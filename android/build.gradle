@@ -1,0 +1,104 @@
+plugins {
+  id 'com.android.application'
+}
+
+android {
+  namespace "com.game.android"
+  compileSdk 35
+
+  defaultConfig {
+    applicationId "com.game.android"
+    minSdk 21
+    targetSdk 35
+    versionCode 1
+    versionName "1.0"
+
+    testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+  }
+
+  sourceSets {
+    main {
+      manifest.srcFile 'src/main/AndroidManifest.xml'
+      java.srcDirs = ['src/main/java']
+      res.srcDirs = ['res']
+      assets.srcDirs = [file('../assets')]
+      jniLibs.srcDirs = ['libs']
+    }
+  }
+
+  packagingOptions {
+    resources {
+      excludes += [
+        'META-INF/DEPENDENCIES', 'META-INF/DEPENDENCIES.txt',
+        'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA',
+        '**/*.gwt.xml'
+      ]
+      pickFirsts += [
+        'META-INF/LICENSE', 'META-INF/LICENSE.txt',
+        'META-INF/NOTICE', 'META-INF/NOTICE.txt',
+        'META-INF/LGPL2.1'
+      ]
+    }
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_1_8
+    targetCompatibility JavaVersion.VERSION_1_8
+    coreLibraryDesugaringEnabled true
+  }
+
+  buildTypes {
+    release {
+      minifyEnabled false
+      proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+    }
+    debug {
+      minifyEnabled false
+    }
+  }
+}
+
+repositories {
+  google()
+  mavenCentral()
+}
+
+configurations { natives }
+
+dependencies {
+  coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+
+  implementation project(':core')
+  implementation "com.badlogicgames.gdx:gdx-backend-android:${gdxVersion}"
+
+  natives "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-arm64-v8a"
+  natives "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-armeabi-v7a"
+  natives "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-x86"
+  natives "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-x86_64"
+}
+
+tasks.register('copyAndroidNatives') {
+  doFirst {
+    ['armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'].each { arch ->
+      file("libs/$arch").mkdirs()
+    }
+    configurations.natives.copy().files.each { jar ->
+      def outputDir = null
+      if (jar.name.contains("armeabi-v7a")) outputDir = file("libs/armeabi-v7a")
+      if (jar.name.contains("arm64-v8a")) outputDir = file("libs/arm64-v8a")
+      if (jar.name.contains("x86_64")) outputDir = file("libs/x86_64")
+      if (jar.name.contains("x86")) outputDir = file("libs/x86")
+      if (outputDir != null) {
+        copy {
+          from zipTree(jar)
+          into outputDir
+          include "*.so"
+        }
+      }
+    }
+  }
+}
+
+tasks.matching { it.name.contains("merge") && it.name.contains("JniLibFolders") }.configureEach { packageTask ->
+  packageTask.dependsOn 'copyAndroidNatives'
+}

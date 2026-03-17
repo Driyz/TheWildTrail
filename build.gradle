@@ -1,0 +1,53 @@
+plugins {
+  id 'java'
+}
+
+version = '1.0'
+ext.appName = 'Game'
+
+repositories {
+  mavenCentral()
+  mavenLocal()
+  maven { url = 'https://jitpack.io' }
+}
+
+dependencies {
+  // твои зависимости, например LWJGL, LibGDX и т.д.
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_1_8
+  targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+// FAT JAR таск
+tasks.register('fatJar', Jar) {
+  group = 'build'
+  description = 'Собирает один JAR со всеми зависимостями'
+
+  archiveBaseName.set("${appName}-${version}")
+  archiveClassifier.set('all')
+  archiveExtension.set('jar')
+
+  manifest {
+    attributes(
+      'Main-Class': 'com.game.lwjgl3.Lwjgl3Launcher' // полностью квалифицированный класс
+    )
+  }
+
+  duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+
+  // добавляем все runtime зависимости
+  from({
+    configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+  })
+
+  // добавляем собственные классы проекта
+  with(tasks.named('jar').get() as CopySpec)
+
+  exclude('META-INF/INDEX.LIST', 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA')
+
+  doLast {
+    println "FAT JAR собран: ${archiveFile.get().asFile.absolutePath}"
+  }
+}

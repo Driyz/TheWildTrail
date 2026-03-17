@@ -1,0 +1,55 @@
+// core/build.gradle
+plugins {
+  id 'java-library'
+  id 'eclipse'
+}
+
+group = rootProject.group
+version = rootProject.version
+
+// Java 8 — libGDX требует 1.8
+java {
+  sourceCompatibility = JavaVersion.VERSION_1_8
+  targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+// Убедимся, что инкрементальная компиляция включена
+tasks.named('compileJava') {
+  options.incremental = true
+}
+
+// Ресурсы и исходники
+sourceSets {
+  main {
+    java {
+      srcDirs = ['src/main/java']
+    }
+    resources {
+      srcDirs = ['src/main/resources']
+    }
+  }
+  test {
+    java {
+      srcDirs = ['src/test/java']
+    }
+  }
+}
+
+repositories {
+  mavenCentral()
+  mavenLocal()
+  maven { url 'https://jitpack.io' }
+}
+
+// Зависимости core (основной gdx)
+dependencies {
+  // Используем api, чтобы зависимость gdx была видна в модуле android
+  api "com.badlogicgames.gdx:gdx:${gdxVersion}"
+}
+
+tasks.named('jar') {
+  manifest {
+    attributes 'Implementation-Title': project.name,
+      'Implementation-Version': project.version
+  }
+}

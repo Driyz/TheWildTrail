@@ -1,0 +1,191 @@
+Bee/beeAttack.png
+Bee/beeHit.png
+Bee/beeHitWight.png
+Bee/beeWalk.png
+BlueBoar/Hit/hitBoar.png
+BlueBoar/Idle/idleBoar.png
+BlueBoar/Run/runBoar.png
+BlueBoar/Walk/walkBoar.png
+Boar/Hit/Hit-Sheet-Black.png
+Boar/Hit/Hit-Sheet-White.png
+Boar/Hit/Hit.aseprite
+Boar/Hit/hitBoar.png
+Boar/Idle/Idle-Sheet-White.png
+Boar/Idle/Idle-Sheet-export-Back.png
+Boar/Idle/Idle.aseprite
+Boar/Idle/idleBoar.png
+Boar/Run/Run-Sheet-Black.png
+Boar/Run/Run-Sheet-White.png
+Boar/Run/Run.aseprite
+Boar/Run/runBoar.png
+Boar/Walk/Walk-Base-Sheet-White.png
+Boar/Walk/Walk-Base-SheetBlack.png
+Boar/Walk/Walk-Base.aseprite
+Boar/Walk/walkBoar.png
+Boar/attackBoar/attackBoar.png
+BrownBoar/Hit/hitBoar.png
+BrownBoar/Idle/idleBoar.png
+BrownBoar/Run/runBoar.png
+BrownBoar/Walk/walkBoar.png
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/Assets/Tiles.aseprite
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/Assets/Tiles.png
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/MockUp/Cover.aseprite
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/MockUp/Cover.png
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/MockUp/MockUp_01.aseprite
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/MockUp/MockUp_01.png
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/MockUp/Tiles.png
+Legacy Fantasy - Debug Map/Legacy Fantasy - Debug Map/Terms.txt
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Buildings.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Buildings.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Hive.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Hive.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Interior-01.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Props-Rocks.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Sprite-0011.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Tiles.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Tiles.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Tree-Assets.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Assets/Tree-Assets.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Background/Background.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/HUD/Base-01.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/HUD/Base-01.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Background.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Background.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Dark-Tree.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Dark-Tree.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Golden-Tree.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Golden-Tree.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Green-Tree.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Green-Tree.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Red-Tree.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Red-Tree.png
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Yellow-Tree.aseprite
+Legacy-Fantasy - High Forest 2.0/Legacy-Fantasy - High Forest 2.3/Trees/Yellow-Tree.png
+Snail/DeadSnail.png
+Snail/HideSnail.png
+Snail/hitSnail.png
+Snail/idleSnail.png
+Snail/walkSnail.png
+Sound/attackBoar.mp3
+Sound/deadBoar.mp3
+Sound/death.mp3
+Sound/hitBoatSound.mp3
+Sound/hitPlayerSound.mp3
+Sound/jump.mp3
+Sound/portalSound.mp3
+Sound/runDirt.ogg
+Sound/sword.mp3
+Sound/woodMusic.mp3
+gameOverScreen/ChatGPT Image 18 февр. 2026 г., 20_01_29.png
+gameOverScreen/ChatGPT Image 19 февр. 2026 г., 20_20_36.png
+gameOverScreen/dffb.png
+gameOverScreen/gameOver.png
+gameOverScreen/kjjs.png
+gameOverScreen/menuButton.png
+gameOverScreen/menuButtonTouch.png
+gameOverScreen/restartButton.png
+gameOverScreen/restartButtonTouch.png
+level1/Background.png
+level1/Dark-Tree.png
+level1/Golden-Tree.png
+level1/Green-Tree.png
+level1/Green-Tree.tsx
+level1/Props-Rocks.png
+level1/Props-Rocks.tsx
+level1/Red-Tree.png
+level1/Red-Tree.tsx
+level1/TilesOrg.png
+level1/Tree-Assets.png
+level1/Tree-Assets.tsx
+level1/Yellow-Tree.png
+level1/Yellow-Tree.tsx
+level1/blockTiles.tsx
+level1/level1Map.tmx
+level1/polygon.tx
+level1/portal.png
+level1/sky.png
+level1/sky.tsx
+level1/treeBlue.tsx
+level2/8b7cf63ebc02486dcdebf99096c71a34.jpg
+level2/Background.png
+level2/Buildings.png
+level2/Buildings.tsx
+level2/Dark-Tree.png
+level2/EE47ez.png
+level2/EE47ruez-edited-free (carve.photos).png
+level2/EE47ruez.png
+level2/Golden-Tree.png
+level2/Green-Tree.png
+level2/Green-Tree.tsx
+level2/Hive.png
+level2/Interior-01.png
+level2/Interior-01.tsx
+level2/Props-Rocks.png
+level2/Props-Rocks.tsx
+level2/Red-Tree.png
+level2/Red-Tree.tsx
+level2/Stalactite.tsx
+level2/TilesOrg.png
+level2/Tree-Assets.png
+level2/Tree-Assets.tsx
+level2/Yellow-Tree.png
+level2/Yellow-Tree.tsx
+level2/bee.tsx
+level2/blockTiles.tsx
+level2/kslDjy.gif
+level2/level2Map.tmx
+level2/polygon.tx
+level2/portal.png
+level2/sky.png
+level2/sky.tsx
+level2/treeBlue.tsx
+level2/образец/frame_0001.png
+level2/образец/frame_0002.png
+level2/образец/frame_0003.png
+level2/образец/frame_0004.png
+menuLevels/ChatGPT Image 11 февр. 2026 г., 23_20_26.png
+menuLevels/ChatGPT Image 12 февр. 2026 г., 07_34_19.png
+menuLevels/backButton.png
+menuLevels/backButtonTouch.png
+menuLevels/buttonLevel1.png
+menuLevels/buttonLevel1Touch.png
+menuLevels/buttonLevel2.png
+menuLevels/buttonLevel2Touch.png
+menuLevels/buttonLevel3.png
+menuLevels/buttonLevel3Touch.png
+menuLevels/buttonLevel4.png
+menuLevels/buttonLevel4Touch.png
+menuLevels/buttonLevel5.png
+menuLevels/buttonLevel5Touch.png
+menuLevels/menuBackgroundBlur.png
+menuScreen/menuBackground.png
+menuScreen/playButtonPos.png
+menuScreen/playButtonTouch.png
+player/AttackPlayer/Attack-01.aseprite
+player/AttackPlayer/Attack-01.gif
+player/AttackPlayer/attackPlayer.png
+player/Dead/Dead.aseprite
+player/Dead/Dead.gif
+player/Dead/dead.png
+player/Idle/Idle.aseprite
+player/Idle/Idle.gif
+player/Idle/idlePlayer.png
+player/Jump-End/Jump-End-Sheet.png
+player/Jump-End/Jump-End.aseprite
+player/Jump-End/Jump-End.gif
+player/Jump-Start/Jump-Start-Sheet.png
+player/Jump-Start/Jump-Start.aseprite
+player/Jump/Jump.aseprite
+player/Jump/Jump.gif
+player/Run/Run.aseprite
+player/Run/Run.gif
+player/Run/runPlayer.png
+player/jumpAll/Jump-All.aseprite
+player/jumpAll/Sprite-0003.aseprite
+player/jumpAll/jumpAll.png
+winScreen/levelCompleate.png
+winScreen/nextLevel.png
+winScreen/nextLevelIMG.png
+winScreen/nextLevelTouch.png
+безымянный.tiled-project
+безымянный.tiled-session

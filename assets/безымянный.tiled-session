@@ -1,0 +1,193 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "level1/level1Map.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "Все файлы (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 0.75
+        },
+        "#backgroundForCave1": {
+            "scaleInDock": 1
+        },
+        "#sky": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level1/Green-Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "level1/Props-Rocks.tsx": {
+            "scaleInDock": 1
+        },
+        "level1/Red-Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "level1/Tree-Assets.tsx": {
+            "scaleInDock": 1
+        },
+        "level1/Yellow-Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "level1/backgroundForCave1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level1/backgroundForCave15.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "level1/blockTiles.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 4
+        },
+        "level1/level1Map.tmx": {
+            "expandedObjectLayers": [
+                16,
+                18
+            ],
+            "scale": 3,
+            "selectedLayer": 14,
+            "viewCenter": {
+                "x": 259.3333333333333,
+                "y": 128.83333333333331
+            }
+        },
+        "level1/sky.tsx": {
+            "scaleInDock": 1
+        },
+        "level1/treeBlue.tsx": {
+            "scaleInDock": 1
+        },
+        "level2/Buildings.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "level2/Green-Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "level2/Interior-01.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "level2/Props-Rocks.tsx": {
+            "scaleInDock": 1
+        },
+        "level2/Red-Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "level2/Stalactite.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 3
+        },
+        "level2/Tree-Assets.tsx": {
+            "scaleInDock": 1
+        },
+        "level2/Yellow-Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "level2/bee.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "level2/blockTiles.tsx": {
+            "scaleInDock": 4
+        },
+        "level2/level2Map.tmx": {
+            "expandedObjectLayers": [
+                29,
+                27,
+                31
+            ],
+            "scale": 3,
+            "selectedLayer": 15,
+            "viewCenter": {
+                "x": 269,
+                "y": 164.16666666666669
+            }
+        },
+        "level2/sky.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1.5
+        },
+        "level2/treeBlue.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "level3/backgroundForBoss1.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "level3/backgroundForBoss2.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "level3/backgroundForCave1.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1.5
+        },
+        "level3/backgroundForCave15.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.5
+        },
+        "level3/level3.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                4,
+                2
+            ],
+            "scale": 2,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 1434,
+                "y": 135.75
+            }
+        },
+        "level3/level3.tmx#backgroundForCave1": {
+            "scaleInDock": 0.5
+        }
+    },
+    "last.externalTilesetPath": "C:/finalGame/assets/level3",
+    "last.imagePath": "C:/finalGame/assets/level3",
+    "last.objectTemplatePath": "C:/finalGame/assets/level1",
+    "map.height": 17,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 204,
+    "openFiles": [
+        "level1/level1Map.tmx",
+        "level2/level2Map.tmx",
+        "level3/level3.tmx"
+    ],
+    "project": "безымянный.tiled-project",
+    "recentFiles": [
+        "level3/level3.tmx",
+        "level2/level2Map.tmx",
+        "level1/level1Map.tmx",
+        "level3/backgroundForBoss2.tsx",
+        "level3/backgroundForBoss1.tsx",
+        "level3/backgroundForCave1.tsx",
+        "level1/backgroundForCave15.tsx",
+        "level1/backgroundForCave1.tsx",
+        "level2/Stalactite.tsx",
+        "level2/Interior-01.tsx",
+        "level2/bee.tsx",
+        "level2/Buildings.tsx"
+    ],
+    "tileset.lastUsedFilter": "Файлы набора тайлов Tiled (*.tsx *.xml)",
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
+}

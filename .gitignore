@@ -1,0 +1,28 @@
+# Build
+build/
+out/
+bin/
+
+# LibGDX
+lwjgl3/build/
+desktop/build/
+
+# Java runtime (ВАЖНО!)
+runtime/
+jdk/
+lwjgl3/jdk17/
+
+# Executables
+*.exe
+*.jar
+
+# Gradle
+.gradle/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store

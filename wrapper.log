@@ -1,0 +1,157 @@
+Initialized native services in: C:\Users\timka\.gradle\native
+Initialized jansi services in: C:\Users\timka\.gradle\native
+
+Welcome to Gradle 9.3.0!
+
+Here are the highlights of this release:
+ - Test reporting improvements
+ - Error and warning improvements
+ - Build authoring improvements
+
+For more details see https://docs.gradle.org/9.3.0/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'command 'C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin\java.exe''. Working directory: C:\Users\timka\.gradle\.tmp\tmp-jvm2858957273039010371probe Command: C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Starting process 'command 'C:\Users\timka\.jdks\openjdk-25.0.1\bin\java.exe''. Working directory: C:\Users\timka\.gradle\.tmp\tmp-jvm1691872755587569527probe Command: C:\Users\timka\.jdks\openjdk-25.0.1\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Starting process 'command 'C:\graalvm-jdk-21.0.10+8.1\bin\java.exe''. Working directory: C:\Users\timka\.gradle\.tmp\tmp-jvm818578680537369112probe Command: C:\graalvm-jdk-21.0.10+8.1\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command 'C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin\java.exe''
+Successfully started process 'command 'C:\Users\timka\.jdks\openjdk-25.0.1\bin\java.exe''
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot, JAVA_VERSION=25.0.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=25.0.1+8-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=25.0.1+8-LTS, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Received JVM installation metadata from 'C:\Program Files\Java\jre1.8.0_481': {JAVA_HOME=C:\Program Files\Java\jre1.8.0_481, JAVA_VERSION=1.8.0_481, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=1.8.0_481-b10, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=25.481-b10, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Received JVM installation metadata from 'C:\Users\timka\.jdks\openjdk-25.0.1': {JAVA_HOME=C:\Users\timka\.jdks\openjdk-25.0.1, JAVA_VERSION=25.0.1, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=25.0.1+8-27, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=25.0.1+8-27, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Starting process 'Gradle build daemon'. Working directory: C:\Users\timka\.gradle\daemon\9.3.0 Command: C:\Users\timka\.gradle\jdks\eclipse_adoptium-17-amd64-windows.2\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -Xms512M -Xmx1G -Dfile.encoding=UTF-8 -Duser.country=RU -Duser.language=ru -Duser.variant -cp C:\Users\timka\.gradle\wrapper\dists\gradle-9.3.0-bin\79n14ral3mx1ozqr3csh2u872\gradle-9.3.0\lib\gradle-daemon-main-9.3.0.jar -javaagent:C:\Users\timka\.gradle\wrapper\dists\gradle-9.3.0-bin\79n14ral3mx1ozqr3csh2u872\gradle-9.3.0\lib\agents\gradle-instrumentation-agent-9.3.0.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.3.0
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 0.924 secs.
+The client will now receive all logging from the daemon (pid: 8236). The daemon log file: C:\Users\timka\.gradle\daemon\9.3.0\daemon-8236.out.log
+Daemon will be stopped at the end of the build 
+Using 16 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Received JVM installation metadata from 'C:\Users\timka\.gradle\jdks\eclipse_adoptium-17-amd64-windows.2': {JAVA_HOME=C:\Users\timka\.gradle\jdks\eclipse_adoptium-17-amd64-windows.2, JAVA_VERSION=17.0.17, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=17.0.17+10, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.17+10, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\finalGame] as hierarchies to watch
+File system watching is active
+Starting Build
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file 'C:\finalGame\settings.gradle'.
+Projects loaded. Root project using build file 'C:\finalGame\build.gradle'.
+Included projects: [root project 'finalGame', project ':android', project ':core', project ':lwjgl3']
+
+> Configure project :
+Evaluating root project 'finalGame' using build file 'C:\finalGame\build.gradle'.
+Resolved plugin [id: 'java']
+
+> Configure project :android
+Evaluating project ':android' using build file 'C:\finalGame\android\build.gradle'.
+WARNING: The option setting 'android.usesSdkInManifest.disallowed=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.sdk.defaultTargetSdkToCompileSdkIfUnset=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.enableR8.fullMode=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.enableAppCompileTimeRClass=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.r8.optimizedResourceShrinking=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.defaults.buildfeatures.resvalues=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Using default execution profile
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+
+> Configure project :core
+Evaluating project ':core' using build file 'C:\finalGame\core\build.gradle'.
+Resolved plugin [id: 'java-library']
+Resolved plugin [id: 'eclipse']
+
+> Configure project :lwjgl3
+Evaluating project ':lwjgl3' using build file 'C:\finalGame\lwjgl3\build.gradle'.
+Caching disabled for Groovy DSL script compilation (cp_proj) because:
+  Build cache is disabled
+  Not worth caching.
+Compiling build file 'C:\finalGame\lwjgl3\build.gradle' using SubsetScriptTransformer.
+Resolved plugin [id: 'java']
+Resolved plugin [id: 'application']
+Caching disabled for Groovy DSL script compilation (proj) because:
+  Build cache is disabled
+  Not worth caching.
+Compiling build file 'C:\finalGame\lwjgl3\build.gradle' using BuildScriptTransformer.
+All projects evaluated.
+Task path ':lwjgl3:fatJar' matched project ':lwjgl3'
+Task name matched 'fatJar'
+Selected primary task 'fatJar' from project :lwjgl3
+Tasks to be executed: [task ':core:compileJava', task ':lwjgl3:compileJava', task ':lwjgl3:processResources', task ':lwjgl3:classes', task ':lwjgl3:fatJar']
+Tasks that were excluded: []
+Resolve mutations for :core:compileJava (Thread[Execution worker Thread 4,5,main]) started.
+:core:compileJava (Thread[included builds,5,main]) started.
+
+> Task :core:compileJava UP-TO-DATE
+Caching disabled for task ':core:compileJava' because:
+  Build cache is disabled
+Skipping task ':core:compileJava' as it is up-to-date.
+work action resolve main (project :core) (Thread[included builds,5,main]) started.
+Resolve mutations for :lwjgl3:compileJava (Thread[Execution worker Thread 4,5,main]) started.
+:lwjgl3:compileJava (Thread[included builds,5,main]) started.
+
+> Task :lwjgl3:compileJava UP-TO-DATE
+Caching disabled for task ':lwjgl3:compileJava' because:
+  Build cache is disabled
+Skipping task ':lwjgl3:compileJava' as it is up-to-date.
+Resolve mutations for :lwjgl3:processResources (Thread[Execution worker Thread 4,5,main]) started.
+:lwjgl3:processResources (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :lwjgl3:processResources
+Caching disabled for task ':lwjgl3:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Task ':lwjgl3:processResources' is not up-to-date because:
+  Input property 'rootSpec$1' file C:\finalGame\assets\Bee has been removed.
+  Input property 'rootSpec$1' file C:\finalGame\assets\Bee\beeAttack.png has been removed.
+  Input property 'rootSpec$1' file C:\finalGame\assets\Bee\beeHit.png has been removed.
+  and more...
+Resolve mutations for :lwjgl3:classes (Thread[Execution worker Thread 4,5,main]) started.
+:lwjgl3:classes (Thread[included builds,5,main]) started.
+
+> Task :lwjgl3:classes
+Skipping task ':lwjgl3:classes' as it has no actions.
+Resolve mutations for :lwjgl3:fatJar (Thread[included builds,5,main]) started.
+:lwjgl3:fatJar (Thread[included builds,5,main]) started.
+
+> Task :lwjgl3:fatJar
+Custom actions are attached to task ':lwjgl3:fatJar'.
+Caching disabled for task ':lwjgl3:fatJar' because:
+  Build cache is disabled
+  Not worth caching
+Task ':lwjgl3:fatJar' is not up-to-date because:
+  One or more additional actions for task ':lwjgl3:fatJar' have changed.
+FAT JAR создан: C:\finalGame\lwjgl3\build\libs\Game-1.0.0-all.jar
+
+[Incubating] Problems report is available at: file:///C:/finalGame/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 9s
+4 actionable tasks: 2 executed, 2 up-to-date
+Watched directory hierarchies: [C:\finalGame]
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.0/userguide/configuration_cache_enabling.html

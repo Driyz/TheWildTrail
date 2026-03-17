@@ -1,0 +1,2 @@
+Error: Could not find or load main class com.game.lwjgl3.Lwjgl3Launcher
+Caused by: java.lang.ClassNotFoundException: com.game.lwjgl3.Lwjgl3Launcher

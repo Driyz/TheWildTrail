@@ -1,0 +1,127 @@
+
+plugins {
+  id 'java'
+  id 'application'
+}
+// Добавляем корневую папку assets в resources этого модуля,
+// чтобы Gradle автоматически включал её в JAR (в корень classpath).
+sourceSets {
+  main {
+    resources {
+      srcDirs += [ rootProject.file('assets') ]
+    }
+  }
+}
+
+def APP_NAME = project.hasProperty('appName') ? project.property('appName') : 'Game'
+def PROJECT_VERSION = project.hasProperty('projectVersion') ? project.property('projectVersion') : '1.0.0'
+def GDX_VERSION = project.hasProperty('gdxVersion') ? project.property('gdxVersion') : '1.11.0'
+
+repositories {
+  mavenCentral()
+  mavenLocal()
+}
+
+sourceSets.main.resources.srcDirs += [ rootProject.file('assets').path ]
+
+dependencies {
+  implementation "com.badlogicgames.gdx:gdx-backend-lwjgl3:${GDX_VERSION}"
+  implementation "com.badlogicgames.gdx:gdx-platform:${GDX_VERSION}:natives-desktop"
+  implementation "com.badlogicgames.gdx:gdx-box2d-platform:${GDX_VERSION}:natives-desktop"
+  implementation "com.badlogicgames.gdx:gdx-freetype-platform:${GDX_VERSION}:natives-desktop"
+  implementation project(':core')
+}
+
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_1_8
+  targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+// Подключаем папку assets из корня проекта как resources этого модуля,
+// тогда Gradle включит её в classpath при упаковке.
+sourceSets {
+  main {
+    resources {
+      // если уже есть srcDirs, мы просто добавляем
+      srcDirs += [ rootProject.file('assets') ]
+    }
+  }
+}
+
+if (JavaVersion.current().isJava9Compatible()) {
+  compileJava.options.release.set(8)
+}
+
+application {
+  application {
+    mainClass = 'com.game.lwjgl3.Lwjgl3Launcher'
+  }
+
+  run {
+    workingDir = rootProject.file('assets')
+  }
+  mainClass.set('com.game.lwjgl3.Lwjgl3Launcher')
+  applicationName = APP_NAME
+}
+
+// ------- FAT JAR -------
+tasks.register('fatJar', Jar) {
+  group = 'build'
+  description = 'Fat JAR including all dependencies and root assets'
+
+  dependsOn configurations.runtimeClasspath
+
+  archiveBaseName.set("Game")
+  archiveVersion.set("1.0.0")
+  archiveClassifier.set("all")
+
+  manifest {
+    attributes 'Main-Class': application.mainClass.get()
+  }
+
+  duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+
+  // Классы проекта
+  from(sourceSets.main.output)
+
+  // Все зависимости
+  from {
+    configurations.runtimeClasspath.collect {
+      it.isDirectory() ? it : zipTree(it)
+    }
+  }
+
+  // 🚀 ПРИНУДИТЕЛЬНО добавить assets в корень JAR
+  from("${rootProject.projectDir}/assets") {
+    include '**/*'
+    into ''
+  }
+}
+
+// ------- extractNatives -------
+if (tasks.findByName('extractNatives') == null) {
+  tasks.register('extractNatives', Copy) {
+    group = 'build'
+    description = 'Распаковка natives -> build/natives'
+    doFirst { println "Распаковка natives -> ${buildDir}/natives" }
+
+    def nativePattern = { String name ->
+      def n = name.toLowerCase(Locale.ROOT)
+      n.contains('natives') || n.contains('native')
+    }
+
+    from({
+      configurations.runtimeClasspath.findAll { f -> nativePattern(f.name) }.collect { zipTree(it) }
+    })
+    into("$buildDir/natives")
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+  }
+}
+
+tasks.register('buildDist') {
+  group = 'distribution'
+  description = 'Собрать fat jar + распаковать natives'
+  dependsOn tasks.named('fatJar')
+  dependsOn tasks.named('extractNatives')
+}
