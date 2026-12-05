@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #121812;
+    color:#E5E5E5;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 16px;
+}
+
+h1 {
+    font-family: "Courier New", monospace;
+    font-size: 42px;
+    color: #A8D5A2;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-family: "Bradley Hand", cursive;
+    color: #7aa574;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    font-family: "Comic Sans MS", monospace;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #A8D5A2;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+}
+section#home img {
+    width: 100%;
+}
+
+section {
+    padding: 20px;
+    background-color: #1B2A20;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+section#MeProject .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+section#MeProject .gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    section#MeProject .gallery {
+        grid-template-columns: 1fr;
+    }
+    nav {
+        flex-wrap: wrap;
+    }
+}
+
+section#contacts input,
+section#contacts textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    border: 1px solid #7aa574;
+    background-color: #121812;
+    color: #E5E5E5;
+}
+
+section#contacts input:focus,
+section#contacts textarea:focus {
+    outline: 2px solid #A8D5A2;
+}
+
+section#contacts button {
+    background-color: #A8D5A2;
+    color: #121812;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #bfffb6;
+    transition: background-color 0.8s ease, border-color 1s ease, color 0.5s ease;
+    font-size: 18px;
+}
+
+section#contacts button:hover {
+    background-color: #2c5f26;
+    border: 1px solid #16be00;
+    color:#9eec93;
+}
+
+section#contacts button:active {
+    transition: background-color 0.07s ease, font-size 0.07s ease, padding 0.07s ease;
+    font-size: 17px;
+    padding: 4px 9px;
+    background-color: #1B4218;
+}
+
+footer a{
+    padding: 3px;
+    text-decoration: none;
+    color: #A8D5A2;
+    transition: color 0.3s ease;
+}
+
+footer a:hover, footer img:hover {
+    color: white;
+    filter: brightness(0) invert(1);
+}
+
+.success {
+    padding: 10px;
+    color: #A8D5A2;
+    margin-top: 10px;
+    border-radius: 6px;
+    background-color: rgba(168, 213, 162, 0.12);
+    text-align: center;
+}
+
+.error {
+    margin-top: 10px;
+    border-radius: 6px;
+    padding: 10px;
+    color: red;
+    background-color: rgba(255, 0, 0, 0.12);
+    text-align: center;
+}
+
+section#home p {
+    font-size: 18px;
+}
